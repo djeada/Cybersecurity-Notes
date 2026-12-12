@@ -6,7 +6,7 @@
 
 2. **Namechk:**   [https://namechk.com/](https://namechk.com/)  Checks the availability of a username across dozens of social media platforms and domain names. It’s useful for both securing a username and finding where a username is already in use.
 
-3. **UserSearch.org:**   [https://usersearch.org/](https://usersearch.org/)   A tool for searching usernames across a wide range of websites, including social networks, gaming platforms, and more. It helps in identifying all platforms where a specific username is registered.
+3. **UserSearch:** [https://usersearch.com/](https://usersearch.com/) Searches usernames across websites to identify possible account matches. Matches are investigative leads to corroborate, not proof of identity or complete platform coverage. Some username checks need no account; full access to integrated premium OSINT data requires an account and payment.
 
 4. **NameCheckup:**  [https://namecheckup.com/](https://namecheckup.com/)  Similar to Namechk, this service checks the availability of a username across social media platforms and domain names. It’s useful for verifying if a username is in use or free to register.
 
